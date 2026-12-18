@@ -30,14 +30,7 @@ Each CSV file has two columns and no header.
 sequence,label
 ~~~
 
-The scripts default to the m6A MOLM13 dataset. Before running them, set the CSV paths in `extract_rinalmo.py`, `train.py` and `test.py` to match the files in this repository.
-
-~~~python
-TRAIN_CSV_PATH = "data/m6A_data/MOLM13_train.csv"
-TEST_CSV_PATH = "data/m6A_data/MOLM13_test.csv"
-~~~
-
-For another dataset, update the dataset prefix, CSV paths, feature directory and experiment name wherever they appear in these scripts.
+Before running `extract_rinalmo.py`, `train.py` and `test.py`, set the dataset prefix, CSV paths, feature directory and experiment name for your dataset in the relevant scripts.
 
 ## Usage
 
