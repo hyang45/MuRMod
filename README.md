@@ -1,6 +1,6 @@
 # MuRMod
 
-A stacking model for predicting RNA modification sites from RNA sequences.
+A model for predicting RNA modification sites from RNA sequences.
 
 ## Repository
 
